@@ -1,0 +1,19 @@
+WIRUS_XP — бесплатный сайт для Telegram-сообщества
+
+1. Откройте index.html в браузере для просмотра. Интернет нужен только для перехода в Telegram.
+2. Создайте публичный репозиторий GitHub: https://github.com/new (например, wirus-xp).
+3. Загрузите index.html и .nojekyll в корень репозитория. Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save.
+4. Когда GitHub покажет адрес опубликованного сайта, скопируйте его. Адрес должен быть реальным, а не примером.
+5. На компьютере с Python выполните в папке проекта: python prepare_seo.py https://ВАШ-РЕАЛЬНЫЙ-АДРЕС/ . Скрипт обновит canonical, og:url, robots.txt и создаст sitemap.xml. Загрузите обновлённый index.html, sitemap.xml и robots.txt. Если Python нет, эти файлы можно подготовить вручную: canonical и og:url должны указывать на реальную главную страницу; sitemap.xml должен содержать её полный URL. На GitHub Pages в подкаталоге robots.txt не является корневым robots.txt домена, поэтому отправляйте sitemap напрямую через панели вебмастеров.
+6. Google: https://search.google.com/search-console/ → добавить ресурс типа URL prefix (Префикс URL) с реальным адресом → подтвердить право владения HTML-файлом или метатегом (вставить в head index.html). После подтверждения: Sitemaps → sitemap.xml; проверка URL → запросить индексирование.
+7. Яндекс: https://webmaster.yandex.ru/ → добавить сайт → подтвердить права HTML-файлом или метатегом → Индексирование → Файлы Sitemap и Переобход страниц. Доступность функций зависит от типа адреса и аккаунта.
+8. Разместите ссылку на сайт в описании и закреплённом сообщении своей группы Telegram https://t.me/wirus_xp_skript. Публикуйте полезные оригинальные материалы, без повторения ключевых слов и покупки спам-ссылок.
+9. Чтобы обновить новости, отредактируйте блок id="news" в index.html и загрузите новую версию. Не меняйте URL без необходимости. Не публикуйте секреты, личные данные из журналов и чужие материалы без разрешения.
+
+Сайт не опубликован автоматически. Индексация и позиции не гарантируются.
+
+Документация:
+https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+https://yandex.ru/support/webmaster/ru/service/quick-start
